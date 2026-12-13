@@ -1,0 +1,3 @@
+experiment,model,feature_set,target,split,train_rows,eval_rows,mae,rmse,mape,r2,bias,fit_seconds
+hybrid_market_calendar_geo_market_residual_rpm,hybrid_market,calendar_geo_market,residual_rpm,holdout,38477,9523,138.68844502199596,643.9435650642464,5.8268267701747485,0.8219439483521093,-110.70438397689577,2.629415384000822
+hybrid_market_calendar_geo_market_masked_residual_rpm,hybrid_market,calendar_geo_market_masked,residual_rpm,holdout_masked,38477,9523,108.94026039657214,631.0411056723638,5.33760819637441,0.8290077514943397,-22.16851196421103,2.629415384000822

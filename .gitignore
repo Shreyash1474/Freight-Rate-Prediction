@@ -1,0 +1,35 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Assessment datasets
+data/*.csv
+
+# Generated model artifacts
+artifacts/
+catboost_info/
+
+# Generated predictions
+validation_predictions.csv
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary and system files
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated scorer outputs
+scorer_results/

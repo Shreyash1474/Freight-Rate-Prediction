@@ -1,0 +1,19 @@
+# Original assessment scorer dependencies
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.0,<3
+
+# Machine learning
+scikit-learn==1.10.0
+catboost==1.2.10
+joblib==1.6.0
+
+# Exploratory data analysis
+seaborn==0.13.2
+jupyter==1.1.1
+
+# Testing and code quality
+pytest==9.2.0
+ruff==0.17.7matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.0,<3
